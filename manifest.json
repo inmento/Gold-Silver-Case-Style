@@ -4,7 +4,7 @@
   "version": "0.2.1",
   "entry": "main.lua",
   "api": 2,
-  "game_version": ">=0.3.57",
+  "game_version": ">=0.4.21",
   "category": "QUALITY_OF_LIFE",
   "profile": "content",
   "games": [
